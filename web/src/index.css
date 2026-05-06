@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --base-screen-height: 1080;
+  --px: calc(1vh / var(--base-screen-height) * 100);
+  font-family:
+    'Google Sans',
+    'Product Sans',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Noto Sans Thai',
+    'Segoe UI',
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+  user-select: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.phone-range {
+  height: 7px;
+  appearance: none;
+  border-radius: 999px;
+  outline: none;
+}
+
+.phone-range::-webkit-slider-thumb {
+  width: 25px;
+  height: 25px;
+  appearance: none;
+  border: 2px solid white;
+  border-radius: 999px;
+  background: white;
+  box-shadow: 0 6px 18px rgb(15 23 42 / 22%);
+}
+
+.camera-warm {
+  filter: sepia(0.12) saturate(1.1);
+}
+
+.camera-mono {
+  filter: grayscale(1);
+}
+
+.camera-vivid {
+  filter: saturate(1.25) contrast(1.08);
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: rotate(-1.5deg);
+  }
+
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
