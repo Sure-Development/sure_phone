@@ -84,3 +84,10 @@ The output will be located in the `web/dist` directory. Ensure your FiveM resour
 ## FiveM Integration
 
 The UI communicates with the FiveM client via the `fetchNui` utility, which handles POST requests to the game engine. Ensure your Lua client scripts are set up to receive and respond to these callbacks.
+
+## Project Status
+
+- [x] **NUI Development**: Currently building out the React-based user interface and core applications.
+- [ ] **Lua Development**: Implementing server and client-side logic for game integration.
+- [ ] **Testing**: Comprehensive testing and bug fixing.
+- [ ] **Production**: Final release and deployment.
